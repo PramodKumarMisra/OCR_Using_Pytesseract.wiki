@@ -4,3 +4,5 @@ For read more about pytesseract go to [Link](https://en.wikipedia.org/wiki/Tesse
 
 
 Latest updated documentation of tesseract are [Link](https://tesseract-ocr.github.io/)
+
+How to install Poppler [https://pypi.org/project/python-poppler/](https://pypi.org/project/python-poppler/)
